@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Carbon Footprint Calculator - Indian Coal Mines</title>
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+    <div class="container">
+        <h1>Indian Coal Mines Carbon Footprint Calculator</h1>
+
+        <!-- User Input Form -->
+        <form id="carbonForm">
+            <div class="input-group">
+                <label for="coalProduction">Annual Coal Production (tons)</label>
+                <input type="number" id="coalProduction" placeholder="e.g., 50000" required>
+            </div>
+
+            <div class="input-group">
+                <label for="fuelConsumption">Annual Fuel Consumption (liters)</label>
+                <input type="number" id="fuelConsumption" placeholder="e.g., 20000" required>
+            </div>
+
+            <div class="input-group">
+                <label for="electricityConsumption">Annual Electricity Consumption (kWh)</label>
+                <input type="number" id="electricityConsumption" placeholder="e.g., 10000" required>
+            </div>
+
+            <button type="submit" class="calculate-btn">Calculate Carbon Footprint</button>
+        </form>
+
+        <!-- Result Display -->
+        <div id="results" class="results">
+            <h2>Your Carbon Footprint:</h2>
+            <p id="carbonFootprintResult"></p>
+            <h3>Pathways to Carbon Neutrality:</h3>
+            <p id="neutralitySuggestions"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
